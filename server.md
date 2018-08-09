@@ -73,10 +73,10 @@ lkcode.hetznercloudapi.Api.ServerActionResponse action = server.Reset();
 
 ## ResetPassword();
 #### public async Task&lt;ServerActionResponse&gt; ResetPassword();
-Resets the root password. Only works for Linux systems that are running the qemu guest agent. Server must be powered on (state on) in order for this operation to succeed.
-
-This will generate a new password for this server and return it.
-
+Resets the root password. Only works for Linux systems that are running the qemu guest agent. Server must be powered on (state on) in order for this operation to succeed.<br />
+<br />
+This will generate a new password for this server and return it.<br />
+<br />
 If this does not succeed you can use the rescue system to netboot the server and manually change your server password by hand.
 ```
 long serverId = 9583;
@@ -89,10 +89,10 @@ string generatedPassword = action.AdditionalActionContent;
 
 ## CreateImage(string description, string type);
 #### public async Task&lt;ServerActionResponse&gt; CreateImage(string description, string type);
-Creates an image (snapshot) from a server by copying the contents of its disks. This creates a snapshot of the current state of the disk and copies it into an image. If the server is currently running you must make sure that its disk content is consistent. Otherwise, the created image may not be readable.
-
-To make sure disk content is consistent, we recommend to shut down the server prior to creating an image.
-
+Creates an image (snapshot) from a server by copying the contents of its disks. This creates a snapshot of the current state of the disk and copies it into an image. If the server is currently running you must make sure that its disk content is consistent. Otherwise, the created image may not be readable.<br />
+<br />
+To make sure disk content is consistent, we recommend to shut down the server prior to creating an image.<br />
+<br />
 You can either create a backup image that is bound to the server and therefore will be deleted when the server is deleted, or you can create an snapshot image which is completely independent of the server it was created from and will survive server deletion. Backup images are only available when the backup option is enabled for the Server. Snapshot images are billed on a per GB basis.
 ```
 long serverId = 9583;
@@ -105,10 +105,10 @@ lkcode.hetznercloudapi.Api.ServerActionResponse action = server.CreateImage(imag
 
 ## RebuildImage(string image);
 #### public async Task&lt;ServerActionResponse&gt; RebuildImage(string image);
-Rebuilds a server overwriting its disk with the content of an image, thereby destroying all data on the target server
-
-The image can either be one you have created earlier (backup or snapshot image) or it can be a completely fresh system image provided by us. You can get a list of all available images with GET /images.
-
+Rebuilds a server overwriting its disk with the content of an image, thereby destroying all data on the target server.<br />
+<br />
+The image can either be one you have created earlier (backup or snapshot image) or it can be a completely fresh system image provided by us. You can get a list of all available images with GET /images.<br />
+<br />
 Your server will automatically be powered off before the rebuild command executes.
 ```
 long serverId = 9583;
