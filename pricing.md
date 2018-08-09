@@ -19,8 +19,8 @@ The cost of one 1GB Image for the full month.
 #### [FloatingIpPricing](https://github.com/lk-code/hetzner-cloud-api-net/wiki/floatingip-pricing) FloatingIp
 The cost of one floating IP per month.
 #### [TrafficPricing](https://github.com/lk-code/hetzner-cloud-api-net/wiki/traffic-pricing) Traffic
-The cost of additional traffic per GB
+The cost of additional traffic per GB.
 #### [ServerBackupPricing](https://github.com/lk-code/hetzner-cloud-api-net/wiki/serverbackup-pricing) ServerBackup
 Will increase base server costs by specific percentage.
 #### List&lt;[ServerTypePricing](https://github.com/lk-code/hetzner-cloud-api-net/wiki/servertype-pricing)&gt; ServerTypes
-Costs of server types per location and type
+Costs of server types per location and type.
