@@ -1,6 +1,6 @@
 ## install the library
 
-coming soon
+install via NuGet is coming soon ;)
 
 ## initialize in your project
 
