@@ -119,3 +119,14 @@ lkcode.hetznercloudapi.Api.ServerActionResponse actionResponse = await server.Re
 ```
 
 # data
+
+#### string Id
+ID of server.
+#### string Name
+Name of the server (must be unique per project and a valid hostname as per RFC 1123).
+#### string Status
+Status of the server.
+#### DateTimeOffset Created
+Point in time when the server was created (in ISO-8601 format) as a System.DateTimeOffset.
+#### [Network](https://github.com/lk-code/hetzner-cloud-api-net/wiki/network) Network
+Public network information. The servers ipv4 address can be found in `public_net->ipv4->ip`.
