@@ -2,3 +2,4 @@ getting started: [here](https://github.com/lk-code/hetzner-cloud-api-net/wiki/ge
 
 ## get data
 server: [here](https://github.com/lk-code/hetzner-cloud-api-net/wiki/server)
+pricings: [here](https://github.com/lk-code/hetzner-cloud-api-net/wiki/pricings)
