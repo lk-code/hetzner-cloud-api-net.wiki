@@ -1,3 +1,4 @@
+# methods
 ## GetAsync();
 #### public static async Task&lt;List&lt;Server&gt;&gt; GetAsync();
 Returns all server in a list.
@@ -116,3 +117,5 @@ lkcode.hetznercloudapi.Api.Server server = await lkcode.hetznercloudapi.Api.Serv
 
 lkcode.hetznercloudapi.Api.ServerActionResponse actionResponse = await server.RebuildImage("test-snapshot");
 ```
+
+# data
