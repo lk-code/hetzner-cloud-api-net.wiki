@@ -8,7 +8,7 @@ List<lkcode.hetznercloudapi.Api.Server> serverList = await lkcode.hetznercloudap
 Server.GetAsync(long id) is static method and returns one server by the given id.
 ```
 long serverId = 9583;
-List<lkcode.hetznercloudapi.Api.Server> serverList = await lkcode.hetznercloudapi.Api.Server.GetAsync(serverId);
+lkcode.hetznercloudapi.Api.Server server = await lkcode.hetznercloudapi.Api.Server.GetAsync(serverId);
 ```
 
 ## GetAsync(string name);
