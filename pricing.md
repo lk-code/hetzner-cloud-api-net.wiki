@@ -14,7 +14,7 @@ lkcode.hetznercloudapi.Api.Pricing pricing = await lkcode.hetznercloudapi.Api.Pr
 Currency the returned prices are expressed in, coded according to ISO 4217.
 #### string VatRate
 The VAT rate used for calculating prices with VAT.
-#### ImagePricing Image
+#### [ImagePricing](https://github.com/lk-code/hetzner-cloud-api-net/wiki/pricing/image-pricing) Image
 #### FloatingIpPricing FloatingIp
 #### TrafficPricing Traffic
 #### ServerBackupPricing ServerBackup
