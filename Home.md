@@ -1,1 +1,1 @@
-Welcome to the hetzner-cloud-api-net wiki!
+getting started: [here](https://github.com/lk-code/hetzner-cloud-api-net/wiki/getting-started)
