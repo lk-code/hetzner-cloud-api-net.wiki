@@ -129,4 +129,4 @@ Status of the server.
 #### DateTimeOffset Created
 Point in time when the server was created (in ISO-8601 format) as a System.DateTimeOffset.
 #### [Network](https://github.com/lk-code/hetzner-cloud-api-net/wiki/network) Network
-Public network information. The servers ipv4 address can be found in `public_net->ipv4->ip`.
+Public network information.
