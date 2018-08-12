@@ -3,4 +3,4 @@ getting started: [here](https://github.com/lk-code/hetzner-cloud-api-net/wiki/ge
 ## get data
 server: [here](https://github.com/lk-code/hetzner-cloud-api-net/wiki/server)<br />
 pricing: [here](https://github.com/lk-code/hetzner-cloud-api-net/wiki/pricing)<br />
-floating-ips: [here](https://github.com/lk-code/hetzner-cloud-api-net/wiki/floating-ips)
+floating-ip: [here](https://github.com/lk-code/hetzner-cloud-api-net/wiki/floating-ip)
