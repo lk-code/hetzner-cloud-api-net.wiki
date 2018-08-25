@@ -8,6 +8,9 @@ open the NuGet-Manager for your project and search for "hetznercloudapi" and ins
 PM> Install-Package hetznercloudapi -Version 1.0.3
 ```
 
+#### View the package on NuGet
+[https://www.nuget.org/packages/hetznercloudapi/](https://www.nuget.org/packages/hetznercloudapi/)
+
 ## initialize in your project
 
 goto the primary init-method in your project and the following line:
