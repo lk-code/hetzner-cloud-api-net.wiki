@@ -5,7 +5,7 @@ open the NuGet-Manager for your project and search for "hetznercloudapi" and ins
 
 ### NuGet-CLI
 ```
-PM> Install-Package hetznercloudapi -Version 1.0.3
+PM> Install-Package hetznercloudapi
 ```
 
 #### View the package on NuGet
