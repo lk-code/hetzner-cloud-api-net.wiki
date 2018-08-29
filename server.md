@@ -1,9 +1,16 @@
 # methods
-## GetAsync();
-#### public static async Task&lt;List&lt;Server&gt;&gt; GetAsync();
-Returns all server in a list.
+## GetAsync(int page = 1);
+#### public static async Task&lt;List&lt;Server&gt;&gt; GetAsync(int page = 1);
+Returns all server in the project on the first page.
 ```
+// returns all server for the first page.
 List<lkcode.hetznercloudapi.Api.Server> serverList = await lkcode.hetznercloudapi.Api.Server.GetAsync();
+```
+Returns all server in the project on the third page.
+```
+// returns all server for the third page.
+int page = 3;
+List<lkcode.hetznercloudapi.Api.Server> serverList = await lkcode.hetznercloudapi.Api.Server.GetAsync(page);
 ```
 
 ## GetAsync(long id);
@@ -14,8 +21,8 @@ long serverId = 9583;
 lkcode.hetznercloudapi.Api.Server server = await lkcode.hetznercloudapi.Api.Server.GetAsync(serverId);
 ```
 
-## GetAsync(string filter);
-#### public static async Task&lt;List&lt;Server&gt;&gt; GetAsync(string filter);
+## GetAsync(string filter, int page = 1);
+#### public static async Task&lt;List&lt;Server&gt;&gt; GetAsync(string filter, int page = 1);
 Returns all server filtered by the given filter-value.
 ```
 string nameToFilter = "server-name";
